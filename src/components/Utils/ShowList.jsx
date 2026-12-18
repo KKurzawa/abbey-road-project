@@ -1,7 +1,7 @@
 const showList = [
     {
         date: 'January 9 2027',
-        time: '8:30pm',
+        time: '8pm',
         venue: 'The Cadieux Cafe',
         venueLink: 'https://www.cadieuxcafe.com/',
         city: '4300 Cadieux Rd, Detroit, MI 48224',
